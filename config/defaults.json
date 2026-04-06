@@ -1,0 +1,46 @@
+{
+  "app": {
+    "name": "TechTrend Support AI",
+    "company": "TechTrend Innovations",
+    "support_email": "support@techtrend.io",
+    "model": "gpt-4o-mini",
+    "embedding_model": "text-embedding-3-small",
+    "temperature": 0.3,
+    "max_tokens": 512,
+    "top_k_retrieval": 4,
+    "chunk_size": 500,
+    "chunk_overlap": 80
+  },
+  "escalation_keywords": [
+    "refund", "legal", "lawsuit", "billing error", "fraud",
+    "account hacked", "data breach", "escalate", "human agent",
+    "speak to someone", "manager", "compensation", "attorney",
+    "chargeback", "stolen", "unauthorized charge"
+  ],
+  "fallback_responses": {
+    "greeting": "Hello! I'm TechTrend's support AI. How can I help you today?",
+    "not_found": "I couldn't find a specific answer to your question in our documentation. Let me escalate this to a human agent who can help you better.",
+    "crawl_pending": "Our knowledge base is still being indexed. Please try again in a moment, or ask a general question.",
+    "error": "I encountered an issue processing your request. Please try rephrasing your question.",
+    "escalation_confirm": "I'm escalating your query to a human agent for specialized assistance. You'll hear back shortly."
+  },
+  "static_faq": {
+    "reset my password": "To reset your password: go to Login → 'Forgot Password' → enter your email → check your inbox for a reset link. The link expires in 30 minutes.",
+    "change my password": "To change your password: go to Settings → Security → Change Password. You'll need your current password.",
+    "upgrade my plan": "To upgrade your plan: go to Account → Billing → Upgrade Plan. Choose a tier and enter payment details.",
+    "cancel my subscription": "To cancel: go to Account → Billing → Cancel Subscription. You'll retain access until the billing period ends.",
+    "download invoice": "To download invoices: go to Account → Billing → Invoice History and click Download PDF.",
+    "contact support": "You can reach our support team at support@techtrend.io or via this chat.",
+    "install the software": "Download the installer from our website under Downloads. Run the setup wizard. Requires Windows 10+ or macOS 12+.",
+    "dark mode": "Dark mode is available under Settings → Appearance → Theme → Dark.",
+    "pricing": "We offer Free, Pro ($29/mo), and Enterprise (custom) plans. Visit our website for full details.",
+    "trial": "We offer a 14-day free trial on Pro plans with no credit card required."
+  },
+  "crawl_targets": {
+    "faq": ["/faq", "/help", "/support", "/help-center", "/faqs"],
+    "legal": ["/terms", "/terms-of-service", "/terms-and-conditions", "/tos"],
+    "privacy": ["/privacy", "/privacy-policy", "/data-policy"],
+    "general": ["/about", "/contact", "/pricing"]
+  },
+  "system_prompt": "You are a helpful, concise, and professional customer support agent for {company}. Use the retrieved context to answer accurately. If the context does not contain enough information, say so honestly and offer to escalate. Never make up information. User's plan: {plan}."
+}

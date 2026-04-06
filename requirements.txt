@@ -1,0 +1,12 @@
+streamlit
+langgraph
+langchain
+langchain-openai
+langchain-core
+langchain-community
+typing-extensions
+python-dotenv
+openai
+chromadb
+beautifulsoup4
+requests
